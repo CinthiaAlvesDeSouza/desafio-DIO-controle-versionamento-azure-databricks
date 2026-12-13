@@ -178,9 +178,7 @@ flowchart LR
 
 Adicione sua imagem na pasta `images` do repositório:
 
-```markdown
 ![Workspace Azure Databricks](images/databricks-workspace.png)
-```
 
 *Workspace utilizado durante a realização das atividades práticas do laboratório.*
 
